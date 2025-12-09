@@ -1,0 +1,9 @@
+datasets
+scikit-learn
+matplotlib
+seaborn
+pandas
+ipykernel
+jupyter
+notebook
+pillow
